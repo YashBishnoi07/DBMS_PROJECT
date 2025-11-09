@@ -67,7 +67,8 @@ v_dailyrevenue: Shows total revenue generated each day.
 👥 Team Members:
 
 Yash Bishnoi
-Siddhant Shaurya 
+Siddhant Shaurya
+Bhumika Jain
 
 🧾 Tools Used:
 
